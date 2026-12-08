@@ -31,11 +31,13 @@ const FLAG_KEY = { bug: 'bug', pbp: 'pbp', ticker: 'pbpTicker', net: 'net', tale
 const FULLS = [
   { id: 'lineups', label: 'Lineups' }, { id: 'teamstats', label: 'Team Stats' }, { id: 'leaders', label: 'Leaders' },
   { id: 'matchup', label: 'Matchup' }, { id: 'linescore', label: 'Line Score' }, { id: 'shotchart', label: 'Shot Chart' },
-  { id: 'assists', label: 'Assists' }, { id: 'matchupbanner', label: 'Matchup Banner' }, { id: 'taletape', label: 'Tale of the Tape' },
+  { id: 'assists', label: 'Assists' }, { id: 'gamecard', label: 'Game Card' }, { id: 'matchupbanner', label: 'Matchup Banner' }, { id: 'taletape', label: 'Tale of the Tape' },
   { id: 'boxscore', label: 'Box Score' }, { id: 'trivia', label: 'Trivia' }, { id: 'nextgame', label: 'Next Game' },
   { id: 'breaker', label: 'Commercial Break' }, { id: 'final', label: 'Final Score' },
   { id: 'momentum', label: 'Momentum' }, { id: 'battle', label: 'Team Battle' }, { id: 'zones', label: 'Shot Zones' },
   { id: 'impact', label: 'Player Impact' }, { id: 'units', label: 'Best Lineups' },
+  { id: 'pmomentum', label: 'Player Momentum' }, { id: 'hothand', label: 'Hot Hand' }, { id: 'foultrouble', label: 'Foul Trouble' },
+  { id: 'scoremix', label: 'Scoring Mix' }, { id: 'plusminus', label: 'Plus Minus' },
   // game day (typed in PRO-LOGIC's Game Day card, or gathered online)
   { id: 'standings', label: 'League Standings' }, { id: 'injuries', label: 'Injuries' },
   { id: 'keys', label: 'Keys to the Game' }, { id: 'around', label: 'Around the League' },
