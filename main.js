@@ -31,7 +31,7 @@ const FLAG_KEY = { bug: 'bug', pbp: 'pbp', ticker: 'pbpTicker', net: 'net', tale
 const FULLS = [
   { id: 'lineups', label: 'Lineups' }, { id: 'teamstats', label: 'Team Stats' }, { id: 'leaders', label: 'Leaders' },
   { id: 'matchup', label: 'Matchup' }, { id: 'linescore', label: 'Line Score' }, { id: 'shotchart', label: 'Shot Chart' },
-  { id: 'assists', label: 'Assists' }, { id: 'gamecard', label: 'Game Card' }, { id: 'matchupbanner', label: 'Matchup Banner' }, { id: 'taletape', label: 'Tale of the Tape' },
+  { id: 'assists', label: 'Assists' }, { id: 'standingsrace', label: 'Standings Race' }, { id: 'matchupbanner', label: 'Matchup Banner' }, { id: 'taletape', label: 'Tale of the Tape' },
   { id: 'boxscore', label: 'Box Score' }, { id: 'trivia', label: 'Trivia' }, { id: 'nextgame', label: 'Next Game' },
   { id: 'breaker', label: 'Commercial Break' }, { id: 'final', label: 'Final Score' },
   { id: 'momentum', label: 'Momentum' }, { id: 'battle', label: 'Team Battle' }, { id: 'zones', label: 'Shot Zones' },
